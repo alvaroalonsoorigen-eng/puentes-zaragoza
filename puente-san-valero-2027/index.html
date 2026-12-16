@@ -763,9 +763,16 @@ html { scroll-padding-top: 84px; }
     }
     return chosen;
   }
+  // Respeta los días que ya has marcado: solo reparte los que te quedan, alrededor de los tuyos
   function autoPlan() {
-    var chosen = new Set();
-    bestPlan(viewModel().strats, state.budget).forEach(function (x) { x.book.forEach(function (d) { chosen.add(d); }); });
+    var mine = new Set(sel()), left = state.budget - mine.size;
+    var chosen = new Set(mine);
+    if (left > 0) {
+      var locked = new Set(lockedFor(state.view));
+      mine.forEach(function (d) { locked.add(d); });
+      var M = model(state.view, locked);
+      bestPlan(M.strats, left).forEach(function (x) { x.book.forEach(function (d) { chosen.add(d); }); });
+    }
     state.sel[state.view] = chosen;
   }
 
@@ -841,10 +848,10 @@ html { scroll-padding-top: 84px; }
 
     var h = "";
     var undo = state.undo && state.undo.view === state.view ? state.undo : null;
-    var undoText = undo ? (undo.kind === "clear" ? "Plan vaciado." : "Tu plan anterior se ha sustituido por el reparto automático.") : "";
+    var undoText = undo ? (undo.kind === "clear" ? "Plan vaciado." : "Se han añadido días con el reparto automático.") : "";
     if (undo) h += "<div class=\"hint\">" + ICON_INFO + "<span>" + undoText + "</span><button class=\"undo\" id=\"undo\">Deshacer</button></div>";
     if (s.used === 0 && !undo) h += "<div class=\"hint\">" + ICON_INFO + "<span><strong>Para empezar:</strong> ajusta tus días de vacaciones y elige puentes en la lista, toca días en el calendario o pulsa Repartir automáticamente.</span></div>";
-    if (state.autoNote && s.used) h += "<div class=\"hint\">" + ICON_INFO + "<span>Reparto automático aplicado: es la combinación de puentes que más días libres te da con tus " + b + " días." + (left > 0 ? (left === 1 ? " Te sobra 1 día: guárdalo" : " Te sobran " + left + " días: guárdalos") + " para el verano, porque ya no hay puentes que los aprovechen mejor." : "") + "</span></div>";
+    if (state.autoNote && s.used) h += "<div class=\"hint\">" + ICON_INFO + "<span>Reparto automático aplicado: respeta los días que ya habías marcado y coloca los que te quedaban en los puentes que más días libres dan." + (left > 0 ? (left === 1 ? " Te sobra 1 día: guárdalo" : " Te sobran " + left + " días: guárdalos") + " para el verano, porque ya no hay puentes que los aprovechen mejor." : "") + "</span></div>";
     if (s.loose) h += "<div class=\"hint\">" + ICON_INFO + "<span><strong>" + (s.loose === 1 ? "1 día suelto</strong> no cierra puente con un festivo y cuenta como un día." : s.loose + " días sueltos</strong> no cierran puente con un festivo y cuentan uno a uno.") + " Salen con borde en el calendario.</span></div>";
     if (left < 0) h += "<div class=\"hint warn\">" + ICON_INFO + "<span>Has pedido más días de los que tienes. Quita " + (-left) + " o sube tus días de vacaciones.</span></div>";
     $("hints").innerHTML = h;
