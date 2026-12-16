@@ -1,5 +1,12 @@
 # Novedades de Puentes de Zaragoza
 
+## 1.6 (16/12/2026): Zaragoza 2027 y calendario de la construcción
+
+- Ahora se centra en 2027 (con enero de 2028); 2026 ya no aparece.
+- Nueva página del calendario laboral de la construcción en Zaragoza 2027 con los días de convenio del BOPZ.
+- Páginas propias para el puente de San Valero 2027 y los puentes de enero y de marzo.
+- Enlace a la nueva web general Puentes de España y correo de contacto para proyectos.
+
 ## 1.5 (16/12/2026): Más fácil de encontrar en Google
 
 - Título y descripción pensados para quien busca «cuándo es el próximo puente en Zaragoza».
