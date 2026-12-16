@@ -1,5 +1,10 @@
 # Novedades de Puentes de Zaragoza
 
+## 1.5 (16/12/2026): Más fácil de encontrar en Google
+
+- Título y descripción pensados para quien busca «cuándo es el próximo puente en Zaragoza».
+- Nueva pregunta frecuente con los próximos puentes de diciembre de 2026 a abril de 2027.
+
 ## 1.4 (18/11/2026): Navegación tipo app en el móvil
 
 - Barra inferior con cuatro accesos directos: Mi plan, Puentes, Calendario y Festivos.
