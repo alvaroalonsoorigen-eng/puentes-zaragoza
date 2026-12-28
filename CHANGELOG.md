@@ -1,5 +1,11 @@
 # Novedades de Puentes de Zaragoza
 
+## 1.7 (28/12/2026): Respuesta directa y tabla de puentes
+
+- Al entrar ves cuándo es el próximo puente y cuántos días faltan.
+- Tabla con todos los puentes de 2027 y los días que hay que pedir.
+- Contador de visitas anónimo, sin cookies.
+
 ## 1.6 (16/12/2026): Zaragoza 2027 y calendario de la construcción
 
 - Ahora se centra en 2027 (con enero de 2028); 2026 ya no aparece.

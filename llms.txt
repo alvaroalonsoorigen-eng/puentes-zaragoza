@@ -1,0 +1,25 @@
+# Puentes de Zaragoza
+
+> Calculadora gratuita de puentes y festivos de 2027, con fuentes de boletines oficiales. Autor: Álvaro Alonso Candial.
+
+## Puentes de 2027 en Zaragoza
+
+- Año Nuevo: del viernes 1 de enero al domingo 3 de enero, 3 días libres sin pedir días
+- Reyes: del viernes 1 de enero al miércoles 6 de enero, 6 días libres pidiendo lunes 4 de enero y martes 5 de enero
+- San Valero: del viernes 29 de enero al domingo 31 de enero, 3 días libres sin pedir días
+- Cincomarzada: del viernes 5 de marzo al domingo 7 de marzo, 3 días libres sin pedir días
+- Jueves Santo y Viernes Santo: del jueves 25 de marzo al domingo 28 de marzo, 4 días libres sin pedir días
+- San Jorge, Día de Aragón: del viernes 23 de abril al domingo 25 de abril, 3 días libres sin pedir días
+- Asunción de la Virgen: del sábado 14 de agosto al lunes 16 de agosto, 3 días libres sin pedir días
+- Fiesta Nacional de España: del sábado 9 de octubre al martes 12 de octubre, 4 días libres pidiendo lunes 11 de octubre
+- Todos los Santos: del sábado 30 de octubre al lunes 1 de noviembre, 3 días libres sin pedir días
+- Día de la Constitución Española: del sábado 4 de diciembre al lunes 6 de diciembre, 3 días libres sin pedir días
+- Inmaculada Concepción: del sábado 4 de diciembre al miércoles 8 de diciembre, 5 días libres pidiendo martes 7 de diciembre
+
+## Páginas
+
+- [Calendario laboral construcción Zaragoza 2027: festivos y convenio](https://alvaroalonsoorigen-eng.github.io/puentes-zaragoza/calendario-construccion-zaragoza/): Los 11 días de convenio y todos los festivos de la construcción en Zaragoza en 2027, según el BOPZ. Tabla con fechas, 1736 horas de jornada y puentes.
+- [Próximo puente en Zaragoza 2027: fechas y días a pedir](https://alvaroalonsoorigen-eng.github.io/puentes-zaragoza/): ¿Cuándo es el próximo puente? Fechas de todos los puentes de 2027 en Zaragoza: San Valero, Cincomarzada, Semana Santa, San Jorge y el Pilar, y qué días pedir.
+- [Puente de San Valero 2027: viernes 29 de enero, festivo](https://alvaroalonsoorigen-eng.github.io/puentes-zaragoza/puente-san-valero-2027/): San Valero 2027 es festivo en Zaragoza el viernes 29 de enero: 3 días libres sin pedir nada, o 9 seguidos pidiendo del 25 al 28. Mira las opciones.
+- [Puente de enero 2027 en Zaragoza: Reyes y San Valero](https://alvaroalonsoorigen-eng.github.io/puentes-zaragoza/puentes-enero-2027/): ¿Qué puentes hay en enero de 2027? Año Nuevo en viernes, Reyes en miércoles y San Valero el viernes 29. Con 4 días pedidos tienes 10 libres.
+- [Puente de marzo 2027 en Zaragoza: Cincomarzada y Semana Santa](https://alvaroalonsoorigen-eng.github.io/puentes-zaragoza/puentes-marzo-2027/): ¿Hay puente en marzo de 2027? Sí: Cincomarzada, del 5 al 7, y Semana Santa, del 25 al 28. Pidiendo 3 días tienes 9 libres seguidos.
